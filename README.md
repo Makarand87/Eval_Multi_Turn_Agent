@@ -1,8 +1,7 @@
 # Evaluating and Improving Agentic Applications
 
-This workspace contains notes, labs, and assignments from the DeepLearning.AI course by Laurie Voss. 
 
-The **Northwind Apparel** project extends the course agent with multi-turn chat, policy search, and evaluations that show where a response succeeded or failed.
+The **MR1_Northwind_Apparel_Project** project extends workings of DeepLearning.AI course (by Laurie Voss) agent with multi-turn chat, policy search, and evaluations that show where a response succeeded or failed.
 
 ## What the project does
 
@@ -15,13 +14,15 @@ The **Northwind Apparel** project extends the course agent with multi-turn chat,
 To try the chat, configure `ANTHROPIC_API_KEY` and run these commands from the workspace root.
 
 ```powershell
-cd 5.7_C1M5_Assignment_completed
+cd project_folder
 python -m pip install -e "./MR1_Northwind_Apparel_Project[chat]"
 python MR1_Chat.py
 ```
 
 Open the local URL shown in the terminal. Choose an example or type your own question, then press **Send**.
 
-To explore the evaluation, open [MR1_Complete_Eval.ipynb](5.7_C1M5_Assignment_completed/MR1_Complete_Eval.ipynb) in the course Python 3.11 environment. The notebook starts local Phoenix as needed and uses the project `mr3_shopping_agent_eval`. Its initialization cell resets that Phoenix project when run.
+To explore the evaluation, open [MR1_Complete_Eval.ipynb](./MR1_Complete_Eval.ipynb) in the course Python 3.11 environment. The notebook starts local Phoenix as needed and uses the project `mr3_shopping_agent_eval`. Its initialization cell resets that Phoenix project when run.
 
 See the [policy handbook](./MR1_policy_handbook.md) and [agent package README](./MR1_Northwind_Apparel_Project/README.md) for more detail.
+
+
