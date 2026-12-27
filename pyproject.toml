@@ -1,0 +1,32 @@
+[project]
+name = "5-7-c1m5-assignment-completed"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic==0.122.0",
+    "apparel-shop-agent",
+    "arize-phoenix==19.11.0",
+    "arize-phoenix-otel==0.17.3",
+    "claude-agent-sdk==0.2.128",
+    "dlai-grader>=2.3.0",
+    "ipykernel>=7.4.0",
+    "ipython-autotime>=0.3.2",
+    "ipywidgets>=8.1.9",
+    "mrmtools",
+    "notebook>=7.7.0",
+    "openai>=3.76.1",
+    "openinference-instrumentation-anthropic==1.1.0",
+    "openinference-instrumentation-claude-agent-sdk==0.1.8",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+]
+
+[tool.uv.workspace]
+members = [
+    "MR1_Northwind_Apparel_Project",
+]
+
+[tool.uv.sources]
+apparel-shop-agent = { workspace = true }
+mrmtools = { path = "C:/Users/Makarand/documents/mrmtools", editable = true }

@@ -1,5 +1,5 @@
 # Install the local apparel agent package and its runtime dependencies.
--e ./apparel-shop-agent
+-e ./MR1_Northwind_Apparel_Project
 
 # Phoenix observability server (provides the `phoenix serve` CLI), the OTel
 # tracer used in the notebook, and the auto-instrumentation for Anthropic calls.
